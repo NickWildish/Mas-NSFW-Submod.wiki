@@ -46,7 +46,7 @@ Effectively, we have just made our first line of dialogue! Hoorah!
 
 From here, we just simply add it to the end of the list of dialogue, ensuring we have a comma at the end like the example above.
 
-## Conclusion
+# Conclusion
 
 If you have trouble with any of these steps, you're more than welcome to create an issue on GitHub or place a message in the support channel on Discord. Feel free to also refer to the commented section at the top of `nsfw_sexting_dialogue.rpy` to give you guidance.
 
