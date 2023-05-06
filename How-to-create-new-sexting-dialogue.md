@@ -18,7 +18,6 @@ The three variation types within each category are the representations of the th
 Now that we have differentiated the types, lets make a new line of dialogue!
 
 # Adding Dialogue
-## Prompts and Quips
 Let's demonstrate how to add dialogue by taking a look at the cute prompts section at the very top.
 
 Above it, you will notice ALOT of comments. These comments contain information about what the types and subtypes of the dialogue mean. For example:
@@ -46,3 +45,9 @@ Let's say that in this example I set it to "CHE" as a subtype. This leaves us wi
 Effectively, we have just made our first line of dialogue! Hoorah!
 
 From here, we just simply add it to the end of the list of dialogue, ensuring we have a comma at the end like the example above.
+
+## Conclusion
+
+If you have trouble with any of these steps, you're more than welcome to create an issue on GitHub or place a message in the support channel on Discord. Feel free to also refer to the commented section at the top of `nsfw_sexting_dialogue.rpy` to give you guidance.
+
+Best of luck!
