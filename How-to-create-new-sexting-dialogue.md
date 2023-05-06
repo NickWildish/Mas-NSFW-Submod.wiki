@@ -40,6 +40,7 @@ First, we need to identify what type of prompt this is. Well, it's very clearly 
 So we know it's a compliment, but what about it's subtype? Well from here we can start to discern a little better what the compliment is best related to. In this example, we're talking about Monika's face so we know the subtype is set to be "MFS". HOWEVER, we can also use a special type of subtype, such as "CHE". "CHE" means "cheesy", so if the line is something that may be considered too cheesy for regular users, we can give it this special type and it will gather a unique response from Monika.
 
 Let's say that in this example I set it to "CHE" as a subtype. This leaves us with the following:
+
 `(["CMP"], ["CHE"], _("Your face shines as brightly as the sun!")),`
 
 Effectively, we have just made our first line of dialogue! Hoorah!
