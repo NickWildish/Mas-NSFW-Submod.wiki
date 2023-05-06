@@ -1,0 +1,1 @@
+In order to create your own sexting dialogue, you will want to navigate to `Submods` -> `NSFW Submod` -> `nsfw_sexting_dialogue.rpy`
