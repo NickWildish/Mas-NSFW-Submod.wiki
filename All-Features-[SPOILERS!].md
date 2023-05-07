@@ -8,9 +8,9 @@ To unlock this feature, you must:
 - Have a minimum of 1000 affection
 - Have had the conversation with Monika regarding sexting in general.
 
-You will know it is unlocked when you navigate to `Talk -> Hey, Monika... -> Sex` you will find a new topic that says `Do you want to sext?`. This won't always be available, as Monika needs time between sessions. You can adjust this amount of time between sessions last, as well as how long the sexting sessions last, by navigating to `Settings -> Submods -> NSFW Submod` and finding a slider called `Endurance`.
+You will know it is unlocked when you navigate to `Talk` -> `Hey, Monika...` -> `Sex` you will find a new topic that says `Do you want to sext?`. This won't always be available, as Monika needs time between sessions. You can adjust this amount of time between sessions last, as well as how long the sexting sessions last, by navigating to `Settings` -> `Submods` -> `NSFW Submod` and finding a slider called `Endurance`.
 
-_Note: There is currently a bug with some people's persistents where Monika does not unlock the `Do you want to sext?` topic even after fulfilling the requirements. You can tell if you are affected by this bug by navigating to `Talk -> I feel...` and selecting `...horny` and Monika suggests sexting. If you are affected by this bug, please visit the Discord support channel and you can find a zip file in one of the pinned comments._
+_Note: There is currently a bug with some people's persistents where Monika does not unlock the `Do you want to sext?` topic even after fulfilling the requirements. You can tell if you are affected by this bug by navigating to `Talk` -> `I feel...` and selecting `...horny` and Monika suggests sexting. If you are affected by this bug, please visit the Discord support channel and you can find a zip file in one of the pinned comments._
 
 ## Fetishes
 The player has the capacity to tell Monika what their individual fetishes are. We provide a pre-existing list of fetishes that the player can either say the like or do not like, which can then influence what prompts the player can use during sexting, and what responses and quips Monika can say.
