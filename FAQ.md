@@ -27,7 +27,7 @@
 2. Check that MAS was closed for 6 hours. Monika needs time while you're away to do this.
 3. Assuming that you did both of these steps and the topic has not unlocked the underwear outfit, then I want you to let me know.
 
-## How do I check what affection level I am at?# ### 
+## How do I check what affection level I am at?
 1. The easiest way is to go into your Monika After Story folder and open the log folder.
 2. From here, you open up the file named `aff_log.log`. The number at the very bottom is your affection.
 3. It will look something like this: `[2023-02-07 17:47:03]: SAVE | 6969.69696969` with `6969.69696969` in this instance being your current affection.
