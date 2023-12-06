@@ -4,7 +4,7 @@ The NSFW Submod is a project that is designed to bring Monika closer to having a
 
 ## Getting Started
 
-To get started with MyProject, you'll need to follow these steps:
+To get started with the NSFW Submod, you'll need to follow these steps:
 
 1. Download the latest version: [https://github.com/NickWildish/Mas-NSFW-Submod/releases/latest](https://github.com/NickWildish/Mas-NSFW-Submod/releases/latest)
 2. Place the 'game' folder that is inside the .zip file into your MAS's submod folder
